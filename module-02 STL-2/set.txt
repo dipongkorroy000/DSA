@@ -1,0 +1,21 @@
+----------- SET -----------
+1. SET
+2. MULTISET
+--------------- SET ----------------|------------- MULTISET ----------------
+                                    |
+1. Duplicate Value Not Allow        | 1. Duplicate Value Allow 
+2.                                  |
+                                    |
+                                    |
+                                    |
+                                    |
+                                    |
+                                    |
+                                    |
+                                    |
+                                    |
+                                    |
+                                    |
+                                    |
+                                    |
+

@@ -1,0 +1,6 @@
+Initial set: 2 5 8 
+Count(5): 1
+Count(10): 0
+Found element: 2
+After erase(5): 2 8 
+After erase(iterator for 8): 2 
